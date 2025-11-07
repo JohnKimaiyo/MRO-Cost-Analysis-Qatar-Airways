@@ -1,0 +1,73 @@
+Year,Month,Cost_Category,Planned_Budget_USD,Actual_Spend_USD,Aircraft_Type
+2024,1,Labor,231889,370987,Widebody
+2024,1,Parts,199383,237920,All
+2024,1,Fuel,470072,316055,Narrowbody
+2024,1,Facilities,114643,508225,Widebody
+2024,1,Training,447668,300599,Widebody
+2024,1,External Services,450367,314469,All
+2024,2,Labor,399343,453581,Narrowbody
+2024,2,Parts,432030,437658,Narrowbody
+2024,2,Fuel,315262,80278,All
+2024,2,Facilities,482387,243141,Widebody
+2024,2,Training,396353,419483,Widebody
+2024,2,External Services,433490,423820,Narrowbody
+2024,3,Labor,190040,120472,All
+2024,3,Parts,449564,524720,All
+2024,3,Fuel,98858,368419,Widebody
+2024,3,Facilities,194577,251778,All
+2024,3,Training,71963,68075,Widebody
+2024,3,External Services,56351,544939,All
+2024,4,Labor,151970,264349,Narrowbody
+2024,4,Parts,151535,263936,All
+2024,4,Fuel,273824,331814,Narrowbody
+2024,4,Facilities,183770,525285,All
+2024,4,Training,50297,79722,All
+2024,4,External Services,69640,184202,Narrowbody
+2024,5,Labor,303055,457621,All
+2024,5,Parts,164868,290527,All
+2024,5,Fuel,402642,303726,All
+2024,5,Facilities,91927,395967,Widebody
+2024,5,Training,475559,516547,Widebody
+2024,5,External Services,373379,426640,Widebody
+2024,6,Labor,495956,290852,Widebody
+2024,6,Parts,352536,337850,Narrowbody
+2024,6,Fuel,476969,434080,Widebody
+2024,6,Facilities,381100,393620,Widebody
+2024,6,Training,326147,126578,Narrowbody
+2024,6,External Services,407542,482968,Narrowbody
+2024,7,Labor,359214,317655,Narrowbody
+2024,7,Parts,196257,467675,Narrowbody
+2024,7,Fuel,458051,515071,All
+2024,7,Facilities,168593,472258,All
+2024,7,Training,277474,298438,Widebody
+2024,7,External Services,222047,537799,Narrowbody
+2024,8,Labor,207584,306553,Narrowbody
+2024,8,Parts,262184,71888,Narrowbody
+2024,8,Fuel,207465,465307,Widebody
+2024,8,Facilities,105834,477049,All
+2024,8,Training,340987,162244,All
+2024,8,External Services,180410,288451,All
+2024,9,Labor,101693,410628,Narrowbody
+2024,9,Parts,315207,235312,Widebody
+2024,9,Fuel,439296,254636,Widebody
+2024,9,Facilities,347047,218651,Widebody
+2024,9,Training,92535,172136,All
+2024,9,External Services,376661,297273,Narrowbody
+2024,10,Labor,84771,451305,Widebody
+2024,10,Parts,79833,273392,Widebody
+2024,10,Fuel,477326,271580,All
+2024,10,Facilities,267172,293079,All
+2024,10,Training,224999,536569,Widebody
+2024,10,External Services,111984,206484,All
+2024,11,Labor,305076,505904,Widebody
+2024,11,Parts,257798,353503,All
+2024,11,Fuel,262503,270499,All
+2024,11,Facilities,200191,172525,Narrowbody
+2024,11,Training,471805,131452,Widebody
+2024,11,External Services,133462,358514,Widebody
+2024,12,Labor,361136,242576,All
+2024,12,Parts,102774,88041,All
+2024,12,Fuel,467435,431625,All
+2024,12,Facilities,128667,328309,Widebody
+2024,12,Training,308289,515066,All
+2024,12,External Services,466069,468676,Narrowbody

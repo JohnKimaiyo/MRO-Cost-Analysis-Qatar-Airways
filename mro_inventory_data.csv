@@ -1,0 +1,501 @@
+Part_Number,Part_Description,Category,Supplier,Current_Stock,Min_Stock_Level,Max_Stock_Level,Unit_Cost_USD,Lead_Time_Days,Last_Order_Date
+P66689,Interior Component 1,Airframe,Honeywell,20,9,44,1719,29,2023-10-26
+P40643,Airframe Component 2,Hydraulics,GE Aviation,22,6,38,32983,72,2023-11-21
+P94365,Engine Component 3,Airframe,Rolls-Royce,6,6,24,23708,11,2023-11-21
+P36254,Airframe Component 4,Avionics,UTC Aerospace,21,9,39,48938,42,2023-08-22
+P89171,Avionics Component 5,Hydraulics,UTC Aerospace,34,9,20,19726,43,2023-10-01
+P62928,Interior Component 6,Landing Gear,UTC Aerospace,0,12,52,49983,26,2023-10-14
+P39829,Avionics Component 7,Hydraulics,UTC Aerospace,13,12,34,33905,82,2023-11-23
+P71438,Hydraulics Component 8,Interior,Safran,50,6,40,12410,61,2023-12-30
+P64747,Avionics Component 9,Interior,Honeywell,35,5,43,9206,80,2023-08-06
+P50051,Hydraulics Component 10,Engine,Honeywell,42,10,41,14877,60,2023-10-21
+P99884,Interior Component 11,Hydraulics,Parker Aerospace,19,10,57,1623,79,2023-07-13
+P28236,Avionics Component 12,Airframe,Parker Aerospace,40,14,58,37709,57,2023-10-10
+P36765,Interior Component 13,Engine,Parker Aerospace,24,8,50,7219,49,2023-11-27
+P69183,Hydraulics Component 14,Airframe,GE Aviation,10,6,55,11741,11,2023-12-28
+P89084,Interior Component 15,Engine,Rolls-Royce,12,6,44,18700,33,2023-09-02
+P48155,Hydraulics Component 16,Landing Gear,GE Aviation,29,5,43,34082,8,2023-08-17
+P52830,Interior Component 17,Interior,Rolls-Royce,7,7,54,27521,68,2023-07-22
+P60986,Avionics Component 18,Avionics,Rolls-Royce,19,11,50,10505,84,2023-11-29
+P50673,Landing Gear Component 19,Avionics,Parker Aerospace,45,15,49,18151,32,2023-07-06
+P28702,Interior Component 20,Engine,Honeywell,38,8,53,21654,79,2023-11-07
+P70319,Interior Component 21,Landing Gear,GE Aviation,47,6,38,42455,65,2023-10-01
+P48987,Interior Component 22,Landing Gear,Rolls-Royce,26,8,31,40583,62,2023-10-30
+P60418,Hydraulics Component 23,Avionics,UTC Aerospace,36,6,45,45886,12,2023-09-04
+P30700,Airframe Component 24,Hydraulics,Parker Aerospace,18,15,24,45847,34,2023-11-08
+P63907,Landing Gear Component 25,Engine,Safran,4,6,52,21465,59,2023-10-28
+P31605,Airframe Component 26,Avionics,Parker Aerospace,2,12,21,4896,88,2023-12-29
+P98555,Hydraulics Component 27,Interior,Honeywell,21,11,32,26096,11,2023-07-07
+P42847,Engine Component 28,Hydraulics,Rolls-Royce,20,15,49,31869,66,2023-07-22
+P20819,Landing Gear Component 29,Hydraulics,Rolls-Royce,45,12,28,30953,42,2023-08-15
+P32359,Engine Component 30,Landing Gear,GE Aviation,11,9,27,35139,57,2023-08-17
+P20169,Hydraulics Component 31,Engine,UTC Aerospace,17,7,48,23567,29,2023-08-29
+P14514,Hydraulics Component 32,Landing Gear,Rolls-Royce,28,5,60,34367,89,2023-12-21
+P96512,Engine Component 33,Interior,UTC Aerospace,19,12,23,39303,7,2023-07-17
+P59465,Avionics Component 34,Avionics,Safran,15,8,25,1151,60,2023-07-12
+P11908,Airframe Component 35,Avionics,UTC Aerospace,42,6,34,6430,28,2023-08-16
+P15768,Interior Component 36,Landing Gear,GE Aviation,20,10,55,41177,31,2023-12-11
+P37147,Landing Gear Component 37,Interior,Honeywell,7,8,33,7039,52,2023-09-25
+P32756,Engine Component 38,Interior,UTC Aerospace,20,5,44,14043,65,2023-08-30
+P18652,Hydraulics Component 39,Airframe,UTC Aerospace,39,10,22,4512,34,2023-10-18
+P49522,Landing Gear Component 40,Interior,GE Aviation,45,13,56,11336,39,2023-07-29
+P88625,Airframe Component 41,Hydraulics,UTC Aerospace,24,15,28,21861,29,2023-12-14
+P51676,Hydraulics Component 42,Interior,GE Aviation,21,5,58,38440,64,2023-10-10
+P76981,Hydraulics Component 43,Hydraulics,Rolls-Royce,32,14,20,15344,9,2023-12-09
+P26260,Airframe Component 44,Avionics,UTC Aerospace,27,8,59,5302,14,2023-08-09
+P59089,Interior Component 45,Airframe,Rolls-Royce,9,11,33,42176,11,2023-09-03
+P88390,Interior Component 46,Hydraulics,Safran,8,9,40,42279,12,2023-11-15
+P64380,Hydraulics Component 47,Airframe,GE Aviation,14,10,41,15976,33,2023-11-20
+P17087,Hydraulics Component 48,Avionics,UTC Aerospace,44,8,58,25101,73,2023-09-25
+P34057,Interior Component 49,Hydraulics,GE Aviation,4,12,24,12713,13,2023-12-14
+P28550,Avionics Component 50,Avionics,GE Aviation,11,14,55,13493,37,2023-11-11
+P20245,Interior Component 51,Hydraulics,Honeywell,19,7,32,16151,61,2023-08-19
+P89410,Avionics Component 52,Airframe,Safran,36,12,60,13299,41,2023-11-05
+P20487,Airframe Component 53,Interior,Honeywell,10,12,48,27801,71,2023-12-08
+P66810,Avionics Component 54,Interior,GE Aviation,48,11,47,5554,45,2023-12-04
+P80411,Avionics Component 55,Landing Gear,UTC Aerospace,11,9,44,30485,46,2023-10-29
+P47122,Interior Component 56,Landing Gear,Parker Aerospace,30,6,41,9055,67,2023-08-24
+P30280,Avionics Component 57,Engine,GE Aviation,32,10,51,26612,60,2023-10-14
+P58908,Interior Component 58,Interior,Safran,41,14,24,26890,11,2023-08-05
+P60439,Landing Gear Component 59,Avionics,Rolls-Royce,48,11,36,49355,51,2023-11-12
+P74044,Hydraulics Component 60,Hydraulics,Safran,44,5,44,27889,38,2023-09-05
+P72616,Engine Component 61,Airframe,UTC Aerospace,45,15,21,45809,89,2023-08-11
+P44253,Landing Gear Component 62,Interior,UTC Aerospace,9,9,35,39562,81,2023-12-21
+P31158,Engine Component 63,Engine,GE Aviation,41,11,45,46372,82,2023-07-25
+P77965,Avionics Component 64,Interior,Rolls-Royce,27,9,39,32910,75,2023-12-20
+P60172,Landing Gear Component 65,Airframe,UTC Aerospace,26,6,26,41792,80,2023-10-01
+P28705,Airframe Component 66,Hydraulics,Rolls-Royce,47,11,39,520,28,2023-11-07
+P10206,Engine Component 67,Engine,UTC Aerospace,26,13,46,42994,43,2023-10-23
+P32365,Avionics Component 68,Airframe,Rolls-Royce,45,7,32,31981,30,2023-11-10
+P24449,Interior Component 69,Landing Gear,Rolls-Royce,11,8,23,49246,30,2023-08-23
+P43993,Interior Component 70,Interior,UTC Aerospace,39,6,60,10987,17,2023-09-18
+P21233,Interior Component 71,Engine,Safran,4,10,21,38480,37,2023-11-04
+P73595,Hydraulics Component 72,Engine,GE Aviation,3,9,20,43702,81,2023-07-15
+P22693,Avionics Component 73,Landing Gear,GE Aviation,24,14,53,49996,41,2023-11-06
+P72027,Airframe Component 74,Landing Gear,Honeywell,21,10,41,20758,37,2023-10-05
+P97173,Interior Component 75,Interior,Parker Aerospace,3,10,41,6665,7,2023-10-29
+P62665,Hydraulics Component 76,Avionics,GE Aviation,38,6,53,18415,38,2023-10-07
+P69233,Landing Gear Component 77,Hydraulics,UTC Aerospace,30,13,46,43368,31,2023-07-05
+P93633,Airframe Component 78,Engine,UTC Aerospace,23,5,40,44528,63,2023-09-02
+P89529,Interior Component 79,Interior,UTC Aerospace,39,6,42,28143,67,2023-12-20
+P23166,Hydraulics Component 80,Interior,Safran,38,8,29,34182,80,2023-11-11
+P14160,Avionics Component 81,Interior,GE Aviation,19,15,55,30692,28,2023-10-27
+P25162,Interior Component 82,Hydraulics,Parker Aerospace,15,8,33,11269,18,2023-08-01
+P67002,Hydraulics Component 83,Engine,Rolls-Royce,20,11,37,14542,39,2023-12-22
+P72429,Hydraulics Component 84,Engine,UTC Aerospace,8,13,60,47640,69,2023-07-28
+P53620,Avionics Component 85,Landing Gear,Parker Aerospace,4,15,41,24807,55,2023-12-19
+P94161,Landing Gear Component 86,Interior,Rolls-Royce,14,9,27,19169,18,2023-08-02
+P21683,Airframe Component 87,Hydraulics,Parker Aerospace,12,6,56,24200,23,2023-09-23
+P59832,Landing Gear Component 88,Hydraulics,GE Aviation,19,5,57,35201,31,2023-10-12
+P65535,Airframe Component 89,Airframe,UTC Aerospace,50,7,53,43599,84,2023-12-03
+P39116,Engine Component 90,Interior,GE Aviation,34,12,40,9583,44,2023-08-30
+P75514,Hydraulics Component 91,Interior,Rolls-Royce,38,9,29,49059,11,2023-12-05
+P51961,Airframe Component 92,Landing Gear,UTC Aerospace,7,9,56,31444,87,2023-08-29
+P74883,Airframe Component 93,Hydraulics,Honeywell,3,10,29,47073,33,2023-08-31
+P16889,Avionics Component 94,Interior,UTC Aerospace,25,9,30,1513,77,2023-10-13
+P54225,Interior Component 95,Hydraulics,Honeywell,22,11,45,4807,74,2023-09-15
+P47010,Hydraulics Component 96,Avionics,UTC Aerospace,35,11,26,8678,48,2023-11-30
+P17094,Hydraulics Component 97,Airframe,Honeywell,41,7,56,9115,63,2023-12-30
+P73234,Airframe Component 98,Avionics,Rolls-Royce,13,8,20,23838,80,2023-07-31
+P98908,Avionics Component 99,Interior,Honeywell,43,7,23,6394,52,2023-11-03
+P33544,Engine Component 100,Engine,Parker Aerospace,41,10,57,28530,26,2023-12-12
+P62952,Avionics Component 101,Engine,GE Aviation,15,11,51,19937,83,2023-08-18
+P95563,Hydraulics Component 102,Interior,UTC Aerospace,50,15,25,30487,90,2023-10-10
+P46073,Hydraulics Component 103,Hydraulics,Honeywell,23,5,27,7743,17,2023-08-05
+P74122,Hydraulics Component 104,Hydraulics,Parker Aerospace,14,5,57,37650,80,2023-11-04
+P45877,Hydraulics Component 105,Hydraulics,GE Aviation,50,14,31,25263,68,2023-12-17
+P66840,Airframe Component 106,Landing Gear,Rolls-Royce,6,10,24,46877,75,2023-08-21
+P63127,Hydraulics Component 107,Engine,Honeywell,35,13,53,32118,15,2023-11-14
+P86640,Landing Gear Component 108,Hydraulics,UTC Aerospace,7,8,27,11940,83,2023-12-29
+P33584,Engine Component 109,Landing Gear,Honeywell,20,6,22,8542,80,2023-08-26
+P95542,Avionics Component 110,Engine,Parker Aerospace,16,5,25,8273,71,2023-09-19
+P57652,Landing Gear Component 111,Avionics,Honeywell,42,5,35,19800,12,2023-11-14
+P48456,Hydraulics Component 112,Landing Gear,Honeywell,8,14,51,45654,47,2023-11-15
+P56152,Landing Gear Component 113,Landing Gear,Parker Aerospace,13,6,22,15638,11,2023-08-22
+P28568,Airframe Component 114,Avionics,Rolls-Royce,38,13,33,38883,52,2023-09-14
+P26841,Hydraulics Component 115,Landing Gear,Honeywell,4,13,36,17183,55,2023-12-18
+P31406,Interior Component 116,Interior,GE Aviation,16,15,47,45615,25,2023-11-19
+P36707,Engine Component 117,Hydraulics,UTC Aerospace,17,15,32,46921,54,2023-11-26
+P96155,Hydraulics Component 118,Landing Gear,Parker Aerospace,10,11,29,20832,62,2023-10-10
+P13396,Landing Gear Component 119,Avionics,GE Aviation,17,6,54,7308,77,2023-10-17
+P18645,Airframe Component 120,Hydraulics,GE Aviation,23,10,37,9689,35,2023-09-13
+P11292,Engine Component 121,Interior,Rolls-Royce,24,6,27,11616,74,2023-09-21
+P87178,Interior Component 122,Engine,Parker Aerospace,22,14,38,36245,41,2023-12-07
+P22984,Engine Component 123,Avionics,Safran,48,11,31,22721,75,2023-11-23
+P87937,Interior Component 124,Interior,Parker Aerospace,8,9,20,45100,72,2023-08-13
+P96188,Avionics Component 125,Avionics,Honeywell,36,9,23,47641,88,2023-10-07
+P42651,Hydraulics Component 126,Landing Gear,Honeywell,45,12,31,28867,52,2023-11-01
+P75828,Airframe Component 127,Airframe,Honeywell,33,8,39,41756,18,2023-09-21
+P63282,Airframe Component 128,Engine,UTC Aerospace,5,6,35,6236,28,2023-11-29
+P17525,Engine Component 129,Hydraulics,Safran,35,12,20,27886,72,2023-08-08
+P72869,Interior Component 130,Landing Gear,UTC Aerospace,43,13,27,26672,8,2023-12-09
+P34927,Hydraulics Component 131,Engine,UTC Aerospace,27,13,42,16105,74,2023-12-27
+P89848,Engine Component 132,Landing Gear,Honeywell,10,15,53,14850,29,2023-07-24
+P58110,Avionics Component 133,Landing Gear,Safran,3,11,51,24944,28,2023-10-08
+P24841,Airframe Component 134,Hydraulics,Rolls-Royce,34,6,38,19706,68,2023-09-18
+P44701,Avionics Component 135,Engine,UTC Aerospace,40,14,45,14351,46,2023-12-16
+P77571,Engine Component 136,Interior,Parker Aerospace,31,5,42,486,85,2023-10-30
+P53063,Airframe Component 137,Airframe,GE Aviation,0,10,31,26449,52,2023-07-07
+P23282,Interior Component 138,Interior,Rolls-Royce,5,13,52,10173,59,2023-08-05
+P73886,Engine Component 139,Avionics,UTC Aerospace,16,8,50,26010,54,2023-09-19
+P57775,Interior Component 140,Avionics,Parker Aerospace,17,6,48,43109,63,2023-08-15
+P28333,Airframe Component 141,Hydraulics,Honeywell,0,10,32,7352,31,2023-09-15
+P15276,Avionics Component 142,Interior,Honeywell,47,10,22,10606,32,2023-11-04
+P97194,Airframe Component 143,Engine,Honeywell,31,13,51,44778,23,2023-09-26
+P62412,Landing Gear Component 144,Hydraulics,UTC Aerospace,24,7,27,7169,9,2023-08-06
+P30387,Airframe Component 145,Landing Gear,GE Aviation,49,15,35,3510,50,2023-10-22
+P88261,Hydraulics Component 146,Engine,Honeywell,30,9,38,31945,17,2023-10-22
+P42472,Landing Gear Component 147,Avionics,UTC Aerospace,32,7,35,18524,21,2023-09-10
+P42421,Hydraulics Component 148,Interior,Rolls-Royce,30,6,52,40149,30,2023-08-22
+P87489,Hydraulics Component 149,Hydraulics,Rolls-Royce,14,6,28,26398,11,2023-09-13
+P35189,Avionics Component 150,Interior,GE Aviation,39,8,25,3439,55,2023-10-17
+P78809,Airframe Component 151,Hydraulics,UTC Aerospace,14,8,41,28023,68,2023-07-20
+P76828,Interior Component 152,Hydraulics,GE Aviation,19,6,37,23927,42,2023-10-02
+P64797,Avionics Component 153,Airframe,GE Aviation,11,5,20,3516,48,2023-08-28
+P47397,Interior Component 154,Airframe,Parker Aerospace,6,11,31,16632,69,2023-10-06
+P53815,Airframe Component 155,Engine,GE Aviation,42,5,55,8639,49,2023-10-05
+P57367,Hydraulics Component 156,Landing Gear,Parker Aerospace,38,10,35,42714,42,2023-08-27
+P86588,Interior Component 157,Engine,GE Aviation,8,15,58,7987,12,2023-12-02
+P95767,Avionics Component 158,Avionics,UTC Aerospace,28,6,24,35920,86,2023-09-30
+P49515,Hydraulics Component 159,Interior,Rolls-Royce,34,7,22,8477,31,2023-10-20
+P82154,Hydraulics Component 160,Airframe,Parker Aerospace,22,10,48,41378,22,2023-10-24
+P18874,Interior Component 161,Interior,Parker Aerospace,32,5,30,39366,42,2023-12-30
+P26899,Airframe Component 162,Engine,Parker Aerospace,3,8,45,32542,75,2023-11-13
+P19828,Avionics Component 163,Interior,Parker Aerospace,24,13,44,26370,84,2023-09-12
+P37122,Avionics Component 164,Engine,Rolls-Royce,36,8,57,45760,8,2023-11-13
+P69695,Landing Gear Component 165,Hydraulics,UTC Aerospace,33,9,39,14539,44,2023-09-11
+P82371,Engine Component 166,Avionics,Rolls-Royce,2,13,35,19226,12,2023-12-15
+P29416,Airframe Component 167,Avionics,Safran,50,5,35,13860,75,2023-08-03
+P10183,Hydraulics Component 168,Airframe,UTC Aerospace,38,10,40,5555,77,2023-09-10
+P27512,Interior Component 169,Landing Gear,Safran,20,5,60,782,52,2023-08-30
+P46659,Avionics Component 170,Airframe,GE Aviation,34,15,57,7075,55,2023-12-19
+P43730,Hydraulics Component 171,Hydraulics,Parker Aerospace,35,8,48,14559,48,2023-09-11
+P36728,Landing Gear Component 172,Hydraulics,Honeywell,9,12,34,47928,62,2023-10-07
+P29442,Interior Component 173,Engine,Honeywell,11,12,31,11641,31,2023-11-27
+P74293,Hydraulics Component 174,Avionics,UTC Aerospace,18,5,39,10777,29,2023-10-13
+P89668,Avionics Component 175,Engine,Rolls-Royce,4,11,35,29920,89,2023-10-16
+P23137,Hydraulics Component 176,Landing Gear,Rolls-Royce,46,5,58,6635,55,2023-10-11
+P12715,Engine Component 177,Engine,UTC Aerospace,2,7,35,5578,41,2023-08-10
+P92232,Landing Gear Component 178,Engine,GE Aviation,50,6,54,48343,50,2023-07-26
+P36518,Avionics Component 179,Interior,Parker Aerospace,28,7,39,21841,68,2023-08-13
+P41956,Engine Component 180,Landing Gear,UTC Aerospace,17,15,54,8165,9,2023-07-16
+P23476,Landing Gear Component 181,Airframe,GE Aviation,32,11,29,179,35,2023-07-11
+P39710,Interior Component 182,Interior,Rolls-Royce,22,15,38,14903,56,2023-12-27
+P24733,Interior Component 183,Avionics,GE Aviation,14,6,38,23516,16,2023-12-09
+P53741,Engine Component 184,Airframe,GE Aviation,2,14,29,11769,61,2023-11-17
+P53888,Landing Gear Component 185,Avionics,UTC Aerospace,27,7,39,41044,43,2023-10-02
+P23621,Airframe Component 186,Interior,UTC Aerospace,23,9,24,242,26,2023-12-19
+P29213,Airframe Component 187,Avionics,Honeywell,28,12,24,7516,80,2023-10-22
+P46500,Avionics Component 188,Engine,Safran,8,7,44,23208,47,2023-11-08
+P65552,Interior Component 189,Hydraulics,Honeywell,38,15,41,9158,90,2023-09-05
+P60224,Interior Component 190,Landing Gear,Honeywell,34,13,51,34996,75,2023-09-01
+P60413,Engine Component 191,Landing Gear,UTC Aerospace,26,13,56,45549,35,2023-12-31
+P21436,Avionics Component 192,Airframe,GE Aviation,13,5,43,36693,67,2023-08-08
+P24438,Engine Component 193,Airframe,Safran,49,7,38,30272,25,2023-11-23
+P65191,Avionics Component 194,Avionics,Rolls-Royce,3,7,27,45698,25,2023-10-09
+P13453,Hydraulics Component 195,Interior,Safran,3,6,57,4934,68,2023-12-04
+P30732,Engine Component 196,Avionics,Safran,9,6,35,5150,8,2023-11-27
+P64590,Avionics Component 197,Avionics,Honeywell,47,7,53,45881,45,2023-11-02
+P63939,Hydraulics Component 198,Airframe,Honeywell,50,15,20,18893,21,2023-08-13
+P17864,Hydraulics Component 199,Engine,Parker Aerospace,48,7,52,10608,8,2023-10-14
+P65524,Hydraulics Component 200,Interior,Parker Aerospace,45,9,56,32990,46,2023-09-01
+P65531,Avionics Component 201,Airframe,GE Aviation,33,11,28,48802,34,2023-10-15
+P91139,Engine Component 202,Avionics,Honeywell,11,13,58,5159,66,2023-11-04
+P51050,Hydraulics Component 203,Hydraulics,Honeywell,24,7,23,24445,89,2023-10-21
+P35523,Airframe Component 204,Engine,GE Aviation,4,10,58,22085,10,2023-09-04
+P46989,Avionics Component 205,Landing Gear,GE Aviation,4,8,58,819,46,2023-08-22
+P82311,Avionics Component 206,Hydraulics,GE Aviation,15,9,25,37463,79,2023-07-16
+P83890,Interior Component 207,Engine,GE Aviation,20,6,39,655,52,2023-09-15
+P62184,Landing Gear Component 208,Avionics,Safran,48,11,42,8588,19,2023-09-27
+P63383,Hydraulics Component 209,Landing Gear,GE Aviation,32,7,21,38581,55,2023-11-04
+P86855,Engine Component 210,Airframe,Rolls-Royce,9,15,49,5261,87,2023-07-28
+P40352,Avionics Component 211,Hydraulics,UTC Aerospace,9,7,52,33936,84,2023-12-18
+P78588,Airframe Component 212,Interior,Rolls-Royce,21,9,43,40959,62,2023-07-15
+P99505,Interior Component 213,Avionics,Rolls-Royce,39,14,24,10087,79,2023-12-12
+P75211,Engine Component 214,Engine,Rolls-Royce,49,9,55,5812,70,2023-07-29
+P69612,Airframe Component 215,Avionics,Safran,10,6,37,37882,53,2023-10-03
+P21695,Engine Component 216,Avionics,UTC Aerospace,49,12,36,31115,39,2023-10-26
+P95235,Avionics Component 217,Engine,Parker Aerospace,31,5,43,18884,58,2023-10-17
+P91223,Hydraulics Component 218,Avionics,Honeywell,23,13,59,20655,54,2023-07-26
+P99417,Interior Component 219,Landing Gear,Honeywell,16,15,22,40772,89,2023-07-19
+P42088,Hydraulics Component 220,Landing Gear,GE Aviation,9,6,38,24729,27,2023-11-27
+P62334,Engine Component 221,Avionics,Honeywell,29,15,25,22967,66,2023-11-01
+P94211,Landing Gear Component 222,Interior,GE Aviation,5,7,26,26114,62,2023-08-25
+P62628,Airframe Component 223,Engine,Safran,21,14,51,14035,67,2023-08-03
+P46487,Interior Component 224,Engine,Parker Aerospace,9,12,29,42057,34,2023-09-24
+P84475,Engine Component 225,Landing Gear,Honeywell,3,10,47,31125,34,2023-07-18
+P37720,Engine Component 226,Hydraulics,Honeywell,17,9,60,11641,17,2023-08-10
+P19077,Airframe Component 227,Interior,GE Aviation,19,12,46,34491,34,2023-12-23
+P44006,Avionics Component 228,Engine,GE Aviation,27,10,39,10882,32,2023-10-02
+P64932,Interior Component 229,Interior,Parker Aerospace,44,7,47,23345,80,2023-10-12
+P11301,Landing Gear Component 230,Landing Gear,Rolls-Royce,4,15,57,40503,25,2023-09-25
+P97040,Hydraulics Component 231,Hydraulics,UTC Aerospace,46,10,20,9963,65,2023-08-11
+P75463,Airframe Component 232,Engine,UTC Aerospace,26,9,53,47435,7,2023-10-28
+P26478,Hydraulics Component 233,Interior,UTC Aerospace,37,6,22,14427,31,2023-10-20
+P81576,Avionics Component 234,Landing Gear,Honeywell,13,10,33,12627,80,2023-07-08
+P58530,Airframe Component 235,Engine,Safran,19,13,27,45930,70,2023-12-18
+P69768,Interior Component 236,Interior,Safran,22,13,47,34386,49,2023-08-03
+P33044,Interior Component 237,Interior,Safran,11,13,58,10759,76,2023-10-24
+P60012,Airframe Component 238,Hydraulics,UTC Aerospace,43,11,60,18662,86,2023-07-30
+P21484,Engine Component 239,Engine,UTC Aerospace,1,14,46,6894,70,2023-12-11
+P81399,Engine Component 240,Hydraulics,Honeywell,32,14,22,43859,44,2023-10-20
+P37770,Avionics Component 241,Interior,Parker Aerospace,24,6,32,30874,22,2023-10-02
+P70810,Interior Component 242,Hydraulics,UTC Aerospace,50,11,20,24652,35,2023-11-11
+P47172,Airframe Component 243,Hydraulics,Safran,19,11,35,372,60,2023-07-13
+P12035,Engine Component 244,Avionics,Safran,33,14,40,22060,28,2023-11-28
+P66363,Avionics Component 245,Landing Gear,Honeywell,12,14,45,3480,80,2023-10-22
+P26891,Hydraulics Component 246,Interior,UTC Aerospace,11,11,40,34000,27,2023-10-24
+P40273,Engine Component 247,Hydraulics,Rolls-Royce,32,6,60,37909,57,2023-12-12
+P44108,Landing Gear Component 248,Avionics,Safran,13,6,25,1780,62,2023-07-07
+P92430,Landing Gear Component 249,Avionics,GE Aviation,39,13,25,37573,55,2023-07-11
+P27111,Interior Component 250,Hydraulics,UTC Aerospace,49,10,31,15810,90,2023-08-30
+P48918,Avionics Component 251,Landing Gear,Rolls-Royce,46,11,36,43305,13,2023-09-13
+P20874,Avionics Component 252,Hydraulics,GE Aviation,40,14,26,7370,65,2023-12-04
+P26080,Engine Component 253,Avionics,Safran,16,7,25,5171,70,2023-10-05
+P37259,Interior Component 254,Engine,Honeywell,50,5,46,4921,69,2023-12-12
+P20002,Avionics Component 255,Hydraulics,Honeywell,24,10,60,29648,27,2023-08-20
+P49158,Engine Component 256,Avionics,UTC Aerospace,36,15,58,2161,22,2023-09-30
+P55453,Interior Component 257,Landing Gear,Parker Aerospace,34,5,30,34293,39,2023-08-05
+P35276,Landing Gear Component 258,Engine,Parker Aerospace,1,13,52,49970,26,2023-08-29
+P57826,Engine Component 259,Avionics,GE Aviation,20,7,34,5568,23,2023-09-11
+P45870,Interior Component 260,Avionics,GE Aviation,22,13,38,30708,70,2023-10-24
+P77194,Interior Component 261,Avionics,Safran,11,8,37,25844,20,2023-12-01
+P87015,Airframe Component 262,Avionics,Rolls-Royce,46,12,47,29339,61,2023-12-04
+P45608,Airframe Component 263,Landing Gear,GE Aviation,38,11,47,13188,79,2023-10-03
+P59015,Hydraulics Component 264,Engine,Honeywell,10,5,52,16684,82,2023-10-17
+P48466,Landing Gear Component 265,Hydraulics,Parker Aerospace,22,11,21,7613,30,2023-09-25
+P66280,Avionics Component 266,Airframe,Rolls-Royce,4,8,43,24477,25,2023-09-23
+P26030,Engine Component 267,Airframe,UTC Aerospace,0,10,33,30598,79,2023-09-25
+P40493,Landing Gear Component 268,Engine,Honeywell,18,14,33,34654,34,2023-07-31
+P83525,Airframe Component 269,Hydraulics,Parker Aerospace,42,6,56,42453,60,2023-12-26
+P67043,Airframe Component 270,Airframe,Rolls-Royce,12,5,51,32779,12,2023-09-13
+P65212,Engine Component 271,Engine,Honeywell,10,14,40,38842,56,2023-09-03
+P85551,Engine Component 272,Airframe,GE Aviation,41,14,20,30362,43,2023-08-07
+P62797,Engine Component 273,Landing Gear,Parker Aerospace,2,10,21,4651,67,2023-07-29
+P64405,Hydraulics Component 274,Airframe,Safran,20,10,45,5327,78,2023-09-23
+P74725,Landing Gear Component 275,Engine,Honeywell,19,12,51,42114,22,2023-10-08
+P90999,Engine Component 276,Engine,Rolls-Royce,3,5,28,6990,48,2023-12-28
+P67105,Avionics Component 277,Avionics,GE Aviation,12,10,54,423,13,2023-09-09
+P15646,Engine Component 278,Engine,Safran,4,9,41,45183,85,2023-10-10
+P45377,Hydraulics Component 279,Avionics,Rolls-Royce,37,12,27,8376,47,2023-08-11
+P86563,Interior Component 280,Hydraulics,Honeywell,42,6,53,34676,37,2023-11-29
+P72642,Hydraulics Component 281,Interior,Safran,20,12,34,6116,40,2023-09-18
+P20852,Airframe Component 282,Landing Gear,Rolls-Royce,42,15,33,45645,16,2023-07-24
+P74828,Engine Component 283,Avionics,GE Aviation,42,8,49,25335,31,2023-11-06
+P23701,Airframe Component 284,Avionics,Parker Aerospace,48,13,52,20636,46,2023-10-29
+P95890,Avionics Component 285,Landing Gear,GE Aviation,8,8,43,25369,64,2023-12-10
+P77300,Avionics Component 286,Interior,Rolls-Royce,4,9,47,10860,46,2023-11-29
+P94984,Engine Component 287,Avionics,Honeywell,6,6,35,1187,65,2023-08-21
+P44964,Engine Component 288,Interior,UTC Aerospace,33,12,42,17504,22,2023-11-22
+P21018,Airframe Component 289,Interior,Rolls-Royce,9,11,52,28336,72,2023-09-28
+P16967,Interior Component 290,Airframe,Safran,6,5,44,48072,61,2023-08-23
+P48535,Avionics Component 291,Interior,Rolls-Royce,38,9,53,39909,70,2023-11-14
+P66828,Engine Component 292,Hydraulics,GE Aviation,41,8,27,14490,21,2023-07-18
+P14677,Landing Gear Component 293,Airframe,Rolls-Royce,4,13,26,18152,35,2023-12-10
+P63026,Interior Component 294,Interior,GE Aviation,14,9,51,13581,28,2023-08-26
+P55564,Hydraulics Component 295,Airframe,UTC Aerospace,38,9,20,6276,30,2023-11-10
+P91542,Interior Component 296,Hydraulics,Safran,44,8,30,20751,15,2023-08-16
+P34555,Airframe Component 297,Interior,Rolls-Royce,0,15,50,28144,49,2023-07-10
+P33267,Airframe Component 298,Engine,Rolls-Royce,43,5,58,23178,67,2023-12-01
+P10131,Interior Component 299,Avionics,Honeywell,7,5,21,37276,44,2023-09-01
+P78848,Landing Gear Component 300,Avionics,Rolls-Royce,49,6,26,20062,49,2023-10-28
+P74312,Hydraulics Component 301,Airframe,Parker Aerospace,16,15,51,16715,53,2023-10-30
+P11777,Airframe Component 302,Airframe,UTC Aerospace,21,13,58,31842,21,2023-09-12
+P99887,Landing Gear Component 303,Hydraulics,UTC Aerospace,1,7,46,14534,25,2023-10-04
+P75251,Engine Component 304,Avionics,Parker Aerospace,47,11,43,13620,18,2023-08-23
+P59516,Hydraulics Component 305,Engine,Safran,40,15,54,29543,74,2023-08-18
+P44774,Hydraulics Component 306,Airframe,Safran,25,14,46,18204,46,2023-08-22
+P15387,Landing Gear Component 307,Landing Gear,UTC Aerospace,21,14,27,28507,65,2023-11-27
+P55481,Airframe Component 308,Engine,GE Aviation,31,15,29,30660,26,2023-11-15
+P47982,Landing Gear Component 309,Landing Gear,UTC Aerospace,10,9,51,18991,15,2023-09-18
+P12043,Interior Component 310,Engine,Rolls-Royce,18,14,27,3586,69,2023-09-21
+P10667,Interior Component 311,Airframe,UTC Aerospace,0,5,36,9125,51,2023-09-15
+P75797,Hydraulics Component 312,Landing Gear,Rolls-Royce,5,9,29,48141,32,2023-10-23
+P86706,Engine Component 313,Airframe,Rolls-Royce,2,12,42,16400,88,2023-10-11
+P65386,Interior Component 314,Engine,Safran,19,14,39,11457,79,2023-10-24
+P98987,Airframe Component 315,Landing Gear,Rolls-Royce,43,8,36,8992,60,2023-11-23
+P36151,Airframe Component 316,Airframe,GE Aviation,19,14,60,30322,76,2023-08-20
+P59278,Interior Component 317,Engine,Rolls-Royce,33,12,40,33118,52,2023-11-01
+P56424,Interior Component 318,Interior,Honeywell,26,12,21,36728,10,2023-10-20
+P21590,Avionics Component 319,Landing Gear,Safran,50,8,57,33667,54,2023-08-06
+P91381,Landing Gear Component 320,Landing Gear,Safran,3,11,28,26507,7,2023-10-31
+P77896,Interior Component 321,Engine,GE Aviation,3,9,26,21955,83,2023-07-29
+P48086,Landing Gear Component 322,Interior,UTC Aerospace,21,5,27,48627,81,2023-12-24
+P76954,Hydraulics Component 323,Hydraulics,GE Aviation,44,8,53,9547,78,2023-11-08
+P27878,Avionics Component 324,Hydraulics,UTC Aerospace,9,9,60,20474,7,2023-11-06
+P91744,Hydraulics Component 325,Avionics,GE Aviation,4,5,29,39670,22,2023-11-15
+P22696,Avionics Component 326,Avionics,GE Aviation,30,5,52,29185,57,2023-07-19
+P25966,Airframe Component 327,Interior,Honeywell,11,8,54,17157,85,2023-12-26
+P67557,Hydraulics Component 328,Landing Gear,GE Aviation,27,7,60,1519,30,2023-08-10
+P96175,Avionics Component 329,Avionics,Parker Aerospace,47,13,32,31305,68,2023-09-17
+P47938,Hydraulics Component 330,Engine,Parker Aerospace,31,10,37,25736,56,2023-12-30
+P24068,Interior Component 331,Interior,Honeywell,9,5,38,30055,22,2023-11-26
+P61043,Engine Component 332,Landing Gear,Safran,2,15,59,29229,12,2023-10-03
+P28258,Interior Component 333,Hydraulics,Honeywell,17,5,30,23545,71,2023-11-10
+P37627,Airframe Component 334,Hydraulics,Parker Aerospace,24,13,24,11535,90,2023-08-12
+P56119,Hydraulics Component 335,Hydraulics,Parker Aerospace,21,12,28,18341,45,2023-10-13
+P18940,Hydraulics Component 336,Interior,Honeywell,30,14,31,37851,71,2023-12-20
+P78869,Airframe Component 337,Avionics,UTC Aerospace,20,14,57,22912,81,2023-12-10
+P62923,Engine Component 338,Engine,GE Aviation,46,7,34,6426,20,2023-11-09
+P99040,Interior Component 339,Airframe,Rolls-Royce,49,8,26,11503,56,2023-10-20
+P18437,Engine Component 340,Landing Gear,Safran,7,5,24,29036,54,2023-12-07
+P92744,Engine Component 341,Avionics,Safran,6,12,44,8830,88,2023-11-28
+P82937,Avionics Component 342,Avionics,Safran,31,12,38,14878,32,2023-08-15
+P66893,Landing Gear Component 343,Avionics,GE Aviation,37,5,60,43921,19,2023-08-26
+P14356,Avionics Component 344,Engine,Safran,49,11,56,35920,16,2023-09-30
+P34288,Hydraulics Component 345,Hydraulics,UTC Aerospace,41,13,51,12560,33,2023-11-28
+P72093,Landing Gear Component 346,Airframe,Safran,39,13,28,4501,63,2023-10-22
+P91981,Interior Component 347,Engine,Parker Aerospace,5,7,53,19644,19,2023-08-04
+P75367,Avionics Component 348,Engine,Parker Aerospace,34,10,21,14781,44,2023-09-07
+P61173,Hydraulics Component 349,Airframe,GE Aviation,10,9,24,35123,80,2023-09-04
+P77863,Landing Gear Component 350,Landing Gear,Safran,25,14,23,35878,21,2023-12-01
+P71732,Airframe Component 351,Hydraulics,GE Aviation,2,10,46,17197,32,2023-09-28
+P17784,Avionics Component 352,Avionics,Parker Aerospace,46,10,23,15541,70,2023-07-23
+P83905,Landing Gear Component 353,Hydraulics,GE Aviation,22,6,46,39300,85,2023-07-25
+P82276,Interior Component 354,Avionics,Safran,46,5,26,2433,70,2023-11-11
+P39523,Hydraulics Component 355,Airframe,Honeywell,30,9,34,1505,14,2023-07-11
+P35712,Landing Gear Component 356,Landing Gear,Honeywell,43,15,21,36308,68,2023-07-18
+P60741,Interior Component 357,Hydraulics,Rolls-Royce,27,11,55,9128,21,2023-10-25
+P25465,Landing Gear Component 358,Airframe,Safran,12,10,47,3896,37,2023-09-02
+P22057,Landing Gear Component 359,Engine,Rolls-Royce,26,13,56,3100,8,2023-09-06
+P17455,Engine Component 360,Engine,Rolls-Royce,28,7,38,2965,47,2023-10-02
+P88959,Hydraulics Component 361,Avionics,Safran,8,14,45,31472,22,2023-12-20
+P20066,Engine Component 362,Airframe,Parker Aerospace,13,12,42,14536,63,2023-09-20
+P58094,Landing Gear Component 363,Airframe,UTC Aerospace,15,13,37,20996,76,2023-11-10
+P23681,Engine Component 364,Airframe,Honeywell,45,14,51,18435,17,2023-08-26
+P27974,Landing Gear Component 365,Avionics,Safran,47,13,33,8144,54,2023-08-10
+P14701,Avionics Component 366,Hydraulics,Honeywell,41,12,27,1495,70,2023-07-13
+P45428,Airframe Component 367,Landing Gear,Honeywell,19,6,23,18390,85,2023-10-11
+P74927,Engine Component 368,Interior,Honeywell,28,5,34,13582,55,2023-08-21
+P96497,Interior Component 369,Landing Gear,GE Aviation,42,9,22,35590,51,2023-07-11
+P89788,Airframe Component 370,Airframe,Parker Aerospace,13,5,41,47665,86,2023-10-24
+P66039,Hydraulics Component 371,Hydraulics,GE Aviation,6,13,44,47370,43,2023-11-18
+P70752,Interior Component 372,Landing Gear,UTC Aerospace,36,13,36,10752,55,2023-11-01
+P41224,Avionics Component 373,Engine,Safran,43,9,25,16479,76,2023-09-18
+P54241,Landing Gear Component 374,Interior,GE Aviation,39,9,43,17712,39,2023-12-19
+P89691,Engine Component 375,Engine,Safran,36,15,40,17435,29,2023-10-26
+P70650,Engine Component 376,Interior,GE Aviation,29,5,42,31570,88,2023-11-24
+P38553,Interior Component 377,Engine,Parker Aerospace,5,9,59,36239,47,2023-07-21
+P67729,Avionics Component 378,Airframe,Safran,16,12,28,15004,87,2023-08-18
+P29254,Landing Gear Component 379,Hydraulics,GE Aviation,14,6,22,12175,71,2023-10-25
+P86007,Airframe Component 380,Engine,Parker Aerospace,45,8,23,46928,40,2023-09-08
+P12112,Hydraulics Component 381,Airframe,Parker Aerospace,45,5,58,15481,51,2023-08-01
+P20155,Landing Gear Component 382,Interior,GE Aviation,32,6,35,13472,48,2023-11-28
+P58674,Hydraulics Component 383,Interior,GE Aviation,41,11,38,9476,10,2023-09-26
+P89556,Airframe Component 384,Airframe,Honeywell,41,10,50,19371,86,2023-07-12
+P31012,Airframe Component 385,Engine,Safran,9,14,21,7062,84,2023-08-28
+P51039,Landing Gear Component 386,Hydraulics,UTC Aerospace,32,14,42,14181,55,2023-12-01
+P14272,Hydraulics Component 387,Hydraulics,Rolls-Royce,24,15,25,5166,35,2023-11-26
+P75994,Landing Gear Component 388,Hydraulics,Parker Aerospace,46,11,54,48140,22,2023-11-17
+P16741,Landing Gear Component 389,Interior,UTC Aerospace,33,13,48,20870,41,2023-08-23
+P85398,Airframe Component 390,Avionics,Safran,15,10,34,29972,47,2023-08-03
+P41594,Interior Component 391,Hydraulics,Honeywell,23,6,42,36830,71,2023-07-24
+P57486,Hydraulics Component 392,Interior,Parker Aerospace,14,12,46,15157,79,2023-08-06
+P80466,Avionics Component 393,Interior,UTC Aerospace,37,15,28,39785,40,2023-09-16
+P54770,Airframe Component 394,Engine,GE Aviation,26,11,52,9825,80,2023-11-08
+P92920,Avionics Component 395,Avionics,Honeywell,0,7,27,27535,40,2023-11-23
+P71585,Hydraulics Component 396,Engine,Rolls-Royce,2,11,21,45322,28,2023-07-23
+P27351,Landing Gear Component 397,Landing Gear,Honeywell,27,10,28,26466,78,2023-09-04
+P48455,Engine Component 398,Airframe,Safran,37,14,59,7162,12,2023-07-23
+P56525,Interior Component 399,Interior,UTC Aerospace,28,11,38,49754,68,2023-12-31
+P27643,Hydraulics Component 400,Avionics,UTC Aerospace,49,14,52,5591,26,2023-07-06
+P87798,Landing Gear Component 401,Airframe,UTC Aerospace,41,12,44,21100,63,2023-08-19
+P76672,Hydraulics Component 402,Landing Gear,Safran,49,6,34,19587,70,2023-09-30
+P16329,Landing Gear Component 403,Landing Gear,Parker Aerospace,37,13,47,18794,48,2023-10-11
+P51756,Avionics Component 404,Avionics,GE Aviation,47,8,47,34122,42,2023-11-29
+P90671,Airframe Component 405,Engine,Safran,18,7,27,18964,42,2023-11-06
+P67529,Avionics Component 406,Avionics,Safran,16,14,26,15283,42,2023-08-10
+P22579,Avionics Component 407,Landing Gear,Parker Aerospace,48,7,21,39316,12,2023-11-20
+P80505,Avionics Component 408,Engine,Honeywell,1,10,33,18570,80,2023-10-22
+P68304,Landing Gear Component 409,Avionics,Honeywell,18,6,27,29224,62,2023-11-08
+P44479,Engine Component 410,Avionics,Safran,46,15,27,23281,17,2023-08-30
+P19745,Airframe Component 411,Avionics,Parker Aerospace,21,9,49,41428,72,2023-12-24
+P19710,Hydraulics Component 412,Hydraulics,Safran,2,11,26,46309,73,2023-09-24
+P34955,Landing Gear Component 413,Hydraulics,UTC Aerospace,2,15,60,622,38,2023-08-09
+P86853,Interior Component 414,Avionics,UTC Aerospace,12,9,50,10024,69,2023-08-21
+P75106,Airframe Component 415,Avionics,Rolls-Royce,40,6,53,47501,34,2023-07-05
+P66927,Engine Component 416,Interior,Parker Aerospace,39,8,31,2643,60,2023-12-28
+P44481,Landing Gear Component 417,Interior,UTC Aerospace,37,8,60,22952,68,2023-11-17
+P96106,Avionics Component 418,Airframe,Rolls-Royce,18,15,51,32227,87,2023-10-13
+P88360,Airframe Component 419,Landing Gear,Honeywell,18,6,34,7464,43,2023-10-20
+P68611,Airframe Component 420,Avionics,UTC Aerospace,27,6,31,30556,47,2023-12-21
+P24881,Airframe Component 421,Hydraulics,Honeywell,45,7,50,32158,83,2023-10-18
+P40783,Engine Component 422,Airframe,Safran,32,8,46,4084,78,2023-09-25
+P44289,Hydraulics Component 423,Airframe,Honeywell,25,12,47,26227,40,2023-07-18
+P45168,Interior Component 424,Hydraulics,Rolls-Royce,21,15,22,20318,64,2023-10-17
+P39007,Landing Gear Component 425,Avionics,Parker Aerospace,13,15,27,40293,85,2023-09-27
+P26936,Landing Gear Component 426,Landing Gear,GE Aviation,46,5,44,6014,49,2023-10-03
+P82468,Engine Component 427,Hydraulics,GE Aviation,33,8,43,35192,32,2023-08-14
+P80215,Interior Component 428,Hydraulics,Rolls-Royce,18,7,43,21825,59,2023-08-29
+P82476,Hydraulics Component 429,Avionics,GE Aviation,2,5,53,6818,71,2023-10-14
+P73556,Engine Component 430,Avionics,Safran,19,5,34,41489,38,2023-07-13
+P45711,Hydraulics Component 431,Engine,Honeywell,41,11,28,48631,41,2023-07-26
+P20030,Engine Component 432,Landing Gear,UTC Aerospace,45,11,21,1066,76,2023-12-06
+P29902,Engine Component 433,Hydraulics,Parker Aerospace,50,11,32,39794,46,2023-09-25
+P65725,Landing Gear Component 434,Hydraulics,GE Aviation,19,9,49,13381,19,2023-09-10
+P95989,Landing Gear Component 435,Interior,Honeywell,18,11,25,14665,59,2023-11-25
+P46511,Interior Component 436,Airframe,UTC Aerospace,34,13,35,25161,9,2023-11-09
+P61595,Airframe Component 437,Landing Gear,UTC Aerospace,6,12,34,37971,10,2023-10-14
+P40423,Interior Component 438,Airframe,Honeywell,36,6,39,21886,25,2023-12-13
+P20962,Engine Component 439,Landing Gear,Rolls-Royce,13,12,57,16481,17,2023-08-10
+P62847,Landing Gear Component 440,Interior,Parker Aerospace,46,14,34,3962,70,2023-09-07
+P63983,Airframe Component 441,Hydraulics,Safran,9,5,40,45254,79,2023-12-05
+P63285,Engine Component 442,Airframe,UTC Aerospace,13,13,51,35855,70,2023-09-23
+P95460,Avionics Component 443,Airframe,Honeywell,45,12,52,36459,17,2023-07-31
+P65797,Hydraulics Component 444,Engine,Honeywell,8,5,30,34174,22,2023-08-16
+P35869,Interior Component 445,Engine,GE Aviation,27,12,30,41136,74,2023-11-06
+P28332,Hydraulics Component 446,Landing Gear,Honeywell,25,5,38,7805,62,2023-09-18
+P98694,Airframe Component 447,Landing Gear,Safran,39,10,56,42712,28,2023-08-10
+P48036,Landing Gear Component 448,Hydraulics,Rolls-Royce,39,10,53,39717,39,2023-11-02
+P70670,Avionics Component 449,Airframe,UTC Aerospace,46,7,30,34465,67,2023-07-07
+P51640,Interior Component 450,Avionics,Rolls-Royce,30,6,20,20536,31,2023-08-25
+P22300,Landing Gear Component 451,Interior,Safran,6,5,59,30816,83,2023-08-14
+P18751,Airframe Component 452,Hydraulics,Parker Aerospace,14,10,60,1025,31,2023-09-13
+P47249,Interior Component 453,Landing Gear,UTC Aerospace,19,10,59,26528,39,2023-11-25
+P80912,Hydraulics Component 454,Hydraulics,Rolls-Royce,4,14,29,6848,34,2023-09-14
+P33373,Airframe Component 455,Landing Gear,GE Aviation,8,13,57,42359,56,2023-09-27
+P85452,Landing Gear Component 456,Landing Gear,Safran,47,14,50,13817,28,2023-07-05
+P40386,Avionics Component 457,Engine,Parker Aerospace,9,7,30,31260,7,2023-09-25
+P20195,Engine Component 458,Avionics,Parker Aerospace,28,11,50,21536,45,2023-11-10
+P25374,Avionics Component 459,Landing Gear,Honeywell,24,11,50,23364,46,2023-11-15
+P51546,Landing Gear Component 460,Engine,Parker Aerospace,13,7,60,18301,25,2023-10-24
+P83464,Interior Component 461,Interior,UTC Aerospace,50,9,27,36662,62,2023-12-18
+P55636,Avionics Component 462,Engine,Safran,29,15,42,47842,61,2023-08-28
+P90868,Landing Gear Component 463,Avionics,Honeywell,23,7,20,12934,63,2023-10-05
+P78944,Avionics Component 464,Engine,Parker Aerospace,19,10,26,24274,39,2023-11-10
+P11703,Landing Gear Component 465,Airframe,GE Aviation,41,9,50,26202,12,2023-12-30
+P43166,Airframe Component 466,Hydraulics,GE Aviation,36,5,50,39916,87,2023-10-29
+P74264,Avionics Component 467,Interior,UTC Aerospace,41,13,26,2603,54,2023-07-12
+P90336,Hydraulics Component 468,Avionics,UTC Aerospace,47,7,28,5527,60,2023-08-04
+P17346,Interior Component 469,Hydraulics,UTC Aerospace,3,10,26,35757,42,2023-08-23
+P95865,Landing Gear Component 470,Hydraulics,GE Aviation,21,15,40,46585,28,2023-12-02
+P58005,Landing Gear Component 471,Engine,UTC Aerospace,25,11,23,4356,31,2023-11-10
+P29334,Hydraulics Component 472,Airframe,GE Aviation,11,12,22,18156,84,2023-08-24
+P76252,Interior Component 473,Avionics,UTC Aerospace,47,5,39,18041,78,2023-10-02
+P25429,Airframe Component 474,Interior,Parker Aerospace,44,6,56,30443,18,2023-08-03
+P21870,Avionics Component 475,Hydraulics,GE Aviation,11,10,57,41166,9,2023-08-17
+P11368,Avionics Component 476,Hydraulics,Safran,29,6,35,20270,89,2023-08-22
+P27397,Airframe Component 477,Engine,Honeywell,45,9,31,18382,24,2023-11-26
+P51358,Interior Component 478,Avionics,Rolls-Royce,17,8,31,19428,40,2023-12-30
+P67619,Airframe Component 479,Engine,Honeywell,22,14,43,22962,89,2023-11-15
+P68939,Hydraulics Component 480,Hydraulics,Rolls-Royce,2,14,44,10304,75,2023-11-27
+P37611,Hydraulics Component 481,Interior,Safran,41,15,38,13695,50,2023-12-31
+P76029,Landing Gear Component 482,Hydraulics,Safran,5,13,33,17022,34,2023-11-01
+P44189,Engine Component 483,Engine,Parker Aerospace,42,15,31,31243,24,2023-11-01
+P86915,Airframe Component 484,Airframe,Parker Aerospace,24,15,57,2318,48,2023-12-31
+P23711,Hydraulics Component 485,Airframe,GE Aviation,10,11,50,22035,50,2023-12-17
+P23134,Avionics Component 486,Airframe,Safran,10,12,54,12300,9,2023-10-25
+P90820,Interior Component 487,Landing Gear,Parker Aerospace,44,11,45,31136,38,2023-09-07
+P58918,Landing Gear Component 488,Airframe,Honeywell,43,11,39,2729,36,2023-11-11
+P24136,Interior Component 489,Interior,Safran,36,11,57,1971,27,2023-11-13
+P31808,Airframe Component 490,Landing Gear,UTC Aerospace,33,8,56,49373,24,2023-08-07
+P96954,Airframe Component 491,Engine,GE Aviation,19,7,42,30162,57,2023-08-16
+P70370,Engine Component 492,Hydraulics,Rolls-Royce,12,7,39,20254,17,2023-08-21
+P40957,Avionics Component 493,Interior,GE Aviation,46,8,29,44973,78,2023-10-08
+P10648,Interior Component 494,Avionics,Safran,6,12,55,45109,57,2023-12-30
+P37851,Interior Component 495,Hydraulics,Honeywell,29,8,26,25500,23,2023-09-24
+P27501,Interior Component 496,Airframe,Safran,43,11,58,25911,75,2023-07-23
+P55464,Interior Component 497,Hydraulics,UTC Aerospace,37,5,34,39980,29,2023-09-03
+P58382,Airframe Component 498,Airframe,Parker Aerospace,0,14,58,49362,57,2023-07-24
+P94617,Avionics Component 499,Avionics,Honeywell,12,5,33,19887,62,2023-07-28
+P54510,Interior Component 500,Hydraulics,Rolls-Royce,27,7,38,20487,56,2023-12-24
